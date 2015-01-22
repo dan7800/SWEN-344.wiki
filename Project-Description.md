@@ -77,13 +77,13 @@ An overview of the deliverables can be found [here](https://github.com/jaredsmit
 
 | Deliverable           | Points |
 |-----------------------|--------|
-| [Requirements Document](https://github.com/jaredsmithse/swen344-curriculum/wiki/Deliverables#requirementsdesign-document)	| 5      |
-| [Design Document](https://github.com/jaredsmithse/swen344-curriculum/wiki/Deliverables#requirementsdesign-document)	| 5      |
-| [R1](https://github.com/jaredsmithse/swen344-curriculum/wiki/Deliverables#r1)	                | 35     |
-| [R1 Post Mortem](https://github.com/jaredsmithse/swen344-curriculum/wiki/Post-Mortems)	| 3      |
+| [Requirements Document](https://github.com/dan7800/SWEN-344/wiki/Deliverables#requirementsdesign-document)	| 5      |
+| [Design Document](https://github.com/dan7800/SWEN-344/wiki/Deliverables#requirementsdesign-document)	| 5      |
+| [R1](https://github.com/dan7800/SWEN-344/wiki/Deliverables#r1)	                | 35     |
+| [R1 Post Mortem](https://github.com/dan7800/SWEN-344/wiki/Post-Mortems)	| 3      |
 | Beta Release        | 3      |
-| [R2](https://github.com/jaredsmithse/swen344-curriculum/wiki/Deliverables#r2)	                | 46     |
-| [R2 Post Mortem](https://github.com/jaredsmithse/swen344-curriculum/wiki/Post-Mortems)	| 3      |
+| [R2](https://github.com/dan7800/SWEN-344/wiki/Deliverables#r2)	                | 46     |
+| [R2 Post Mortem](https://github.com/dan7800/SWEN-344/wiki/Post-Mortems)	| 3      |
 
 ### Project Tips
 
