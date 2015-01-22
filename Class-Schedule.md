@@ -1,12 +1,13 @@
-Quick Jump:
-[Week 1](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-1)     [Week 2](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-2)    <br>
-[Week 3](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-3)     [Week 4](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-4)    <br>
-[Week 5](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-5)     [Week 6](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-6)    <br>
-[Week 7](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-7)     [Week 8](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-8)    <br>
-[Week 9](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-9)     [Week 10](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-10)  <br> 
-[Week 11](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-11)   [Week 12](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-12)  <br> 
-[Week 13](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-13)   [Week 14](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-14)  <br> 
-[Week 15](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-15)
+Quick Jump: | 
+--- | ---
+[Week 1](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-1)    | [Week 2](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-2)    
+[Week 3](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-3)    | [Week 4](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-4)    
+[Week 5](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-5)    | [Week 6](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-6)    
+[Week 7](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-7)    | [Week 8](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-8)    
+[Week 9](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-9)    | [Week 10](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-10)   
+[Week 11](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-11)  | [Week 12](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-12)   
+[Week 13](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-13)  | [Week 14](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-14)   
+[Week 15](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-15)  | 
 
 ***
 
