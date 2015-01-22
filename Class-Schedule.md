@@ -180,7 +180,7 @@
   - Supporting Materials
   - Class Activity
   - Project Deliverable
-    * R1
+    * [R1][7-1-4]
   - Project Points: 37
 + **Session 2**
   - Topic(s): R1 Presentations
@@ -202,7 +202,7 @@
   - Class Activity
     * Post Mortem
   - Project Deliverable
-    * R1 Post Mortem
+    * [R1 Post Mortem][8-1-4]
   - Project Points: 3
 + **Session 2**
   - Topic(s): Designing Databases
@@ -367,7 +367,7 @@
   - Supporting Materials
   - Class Activity
   - Project Deliverable
-    * R2
+    * [R2][15-1-4]
   - Project Points: 43
 + **Session 2**
   - Topic(s): Final Project Presentations
@@ -380,7 +380,7 @@
   - Supporting Materials
   - Class Activity
   - Project Deliverable
-    * R2 Post Mortem
+    * [R2 Post Mortem][15-3-4]
   - Project Points: 3
 
 
@@ -393,6 +393,8 @@
 [3-3-3-2]: http://www.w3schools.com/webservices/ws_intro.asp
 [5-1-3-1]: http://msdn.microsoft.com/en-us/library/hh404088.aspx
 [5-1-3-2]: http://www.adminitrack.com/articles/testingyourwebapps.aspx
+[7-1-4]: https://github.com/dan7800/SWEN-344/wiki/Deliverables#r1
+[8-1-4]: https://github.com/dan7800/SWEN-344/wiki/Post-Mortems
 [8-2-3-1]: 
 [8-2-3-2]: http://www.w3schools.com/sql/
 [8-2-3-3]: http://www.smartdraw.com/resources/tutorials/entity-relationship-diagrams/
@@ -401,3 +403,5 @@
 [10-2-3-2]: https://www.owasp.org/index.php/Application_Threat_Modeling
 [11-1-3]: http://speckyboy.com/2011/03/31/10-essential-web-application-usability-guidelines/
 [13-1-5]: http://www.se.rit.edu/~swen-344/homeworks/homeworktools.html
+[15-1-4]: https://github.com/dan7800/SWEN-344/wiki/Deliverables#r2
+[15-3-4]: http://github.com/dan7800/SWEN-344/wiki/Post-Mortems
