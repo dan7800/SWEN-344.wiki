@@ -1,4 +1,4 @@
-Quick Jump: | 
+Quick Jump | By Week
 --- | ---
 [Week 1](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-1)    | [Week 2](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-2)    
 [Week 3](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-3)    | [Week 4](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-4)    
