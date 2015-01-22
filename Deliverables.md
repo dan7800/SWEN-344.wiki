@@ -2,12 +2,12 @@
 - Team Creation
 - VM/ VCS & Bug Tracking tool setup
 - Project Requirements document
-- [Design Document](https://github.com/jaredsmithse/swen344-curriculum/wiki/Deliverables#requirementsdesign-document)
-- [Release 1](https://github.com/jaredsmithse/swen344-curriculum/wiki/Deliverables#r1)
-- [Team reflection](https://github.com/jaredsmithse/swen344-curriculum/wiki/Post-Mortems)
+- [Design Document](https://github.com/dan7800/SWEN-344/wiki/Deliverables#requirementsdesign-document)
+- [Release 1](https://github.com/dan7800/SWEN-344/wiki/Deliverables#r1)
+- [Team reflection](https://github.com/dan7800/SWEN-344/wiki/Post-Mortems)
 - Beta release
-- [Release 2](https://github.com/jaredsmithse/swen344-curriculum/wiki/Deliverables#r2)
-- [Post mortem](https://github.com/jaredsmithse/swen344-curriculum/wiki/Post-Mortems)
+- [Release 2](https://github.com/dan7800/SWEN-344/wiki/Deliverables#r2)
+- [Post mortem](https://github.com/dan7800/SWEN-344/wiki/Post-Mortems)
 
 #### Bug Tracker
 - I do not care which one you use, however I would advise not spending much time selecting one, or setting one up yourself.
@@ -56,10 +56,10 @@
 - Other items as will be defined by customer,
 
 #### Presentation
-Presentation guidelines can be found [here](https://github.com/jaredsmithse/swen344-curriculum/wiki/Presentations)
+Presentation guidelines can be found [here](https://github.com/dan7800/SWEN-344/wiki/Presentations)
 
 #### Post Mortem
-Post Mortem guidelines can be found [here](https://github.com/jaredsmithse/swen344-curriculum/wiki/Post-Mortems)
+Post Mortem guidelines can be found [here](https://github.com/dan7800/SWEN-344/wiki/Post-Mortems)
 
 ## R2 
 #### (You will want to clarify exactly what the customer desires)
@@ -98,7 +98,7 @@ Post Mortem guidelines can be found [here](https://github.com/jaredsmithse/swen3
    * Mobile devices (Iphone, Ipad, Android)
 
 #### R2 Presentations
-Presentation guidelines can be found [here](https://github.com/jaredsmithse/swen344-curriculum/wiki/Presentations) 
+Presentation guidelines can be found [here](https://github.com/dan7800/SWEN-344/wiki/Presentations) 
 
 #### Post Mortem
-Post Mortem guidelines can be found [here](https://github.com/jaredsmithse/swen344-curriculum/wiki/Post-Mortems)
+Post Mortem guidelines can be found [here](https://github.com/dan7800/SWEN-344/wiki/Post-Mortems)
