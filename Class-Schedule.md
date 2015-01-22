@@ -1,3 +1,5 @@
+Contents:
+
 ### Week 1
 + **Session 1**
   - Topic(s): Course Introduction
