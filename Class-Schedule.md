@@ -393,15 +393,15 @@
 [3-3-3-2]: http://www.w3schools.com/webservices/ws_intro.asp
 [5-1-3-1]: http://msdn.microsoft.com/en-us/library/hh404088.aspx
 [5-1-3-2]: http://www.adminitrack.com/articles/testingyourwebapps.aspx
-[7-1-4]: https://github.com/dan7800/SWEN-344/wiki/Deliverables#r1
-[8-1-4]: https://github.com/dan7800/SWEN-344/wiki/Post-Mortems
+[7-1-4]: http://github.com/dan7800/SWEN-344/wiki/Deliverables#r1
+[8-1-4]: http://github.com/dan7800/SWEN-344/wiki/Post-Mortems
 [8-2-3-1]: 
 [8-2-3-2]: http://www.w3schools.com/sql/
 [8-2-3-3]: http://www.smartdraw.com/resources/tutorials/entity-relationship-diagrams/
 [9-3-3]: http://janderson99.hubpages.com/hub/HTML5-is-Here-Now-HTML5-Benefits-for-Users-and-Developers
 [10-2-3-1]: http://www.sans.org/critical-security-controls/
-[10-2-3-2]: https://www.owasp.org/index.php/Application_Threat_Modeling
+[10-2-3-2]: http://www.owasp.org/index.php/Application_Threat_Modeling
 [11-1-3]: http://speckyboy.com/2011/03/31/10-essential-web-application-usability-guidelines/
 [13-1-5]: http://www.se.rit.edu/~swen-344/homeworks/homeworktools.html
-[15-1-4]: https://github.com/dan7800/SWEN-344/wiki/Deliverables#r2
+[15-1-4]: http://github.com/dan7800/SWEN-344/wiki/Deliverables#r2
 [15-3-4]: http://github.com/dan7800/SWEN-344/wiki/Post-Mortems
