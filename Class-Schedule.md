@@ -1,11 +1,9 @@
 #### Quick Jump
 ~ | ~ | ~
 --- | --- | ---
-[Week 1][Week1]  | [Week 2][Week2]  | [Week 3][Week3]
-[Week 4][Week4]  | [Week 5][Week5]  | [Week 6][Week6]
-[Week 7][Week7]  | [Week 8][Week8]  | [Week 9][Week9]
-[Week 10][Week10] | [Week 11][Week11] | [Week 12][Week12]
-[Week 13][Week13] | [Week 14][Week14] | [Week 15][Week15]
+[Week 1][Week1]   | [Week 2][Week2]    | [Week 3][Week3]   | [Week 4][Week4]   | [Week 5][Week5] 
+[Week 6][Week6]   | [Week 7][Week7]    | [Week 8][Week8]   | [Week 9][Week9]   | [Week 10][Week10] 
+[Week 11][Week11] | [Week 12][Week12]  | [Week 13][Week13] | [Week 14][Week14] | [Week 15][Week15]
 
 [Week1]: https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-1   
 [Week2]: https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-2  
