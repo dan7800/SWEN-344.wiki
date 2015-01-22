@@ -1,104 +1,407 @@
-###List of Deliverables
-- Team Creation
-- VM/ VCS & Bug Tracking tool setup
-- Project Requirements document
-- [Design Document](https://github.com/dan7800/SWEN-344/wiki/Deliverables#requirementsdesign-document)
-- [Release 1](https://github.com/dan7800/SWEN-344/wiki/Deliverables#r1)
-- [Team reflection](https://github.com/dan7800/SWEN-344/wiki/Post-Mortems)
-- Beta release
-- [Release 2](https://github.com/dan7800/SWEN-344/wiki/Deliverables#r2)
-- [Post mortem](https://github.com/dan7800/SWEN-344/wiki/Post-Mortems)
+#### Quick Jump
+~ | ~ | ~
+--- | --- | ---
+[Week 1][Week1]  | [Week 2][Week2]  | [Week 3][Week3]
+[Week 4][Week4]  | [Week 5][Week5]  | [Week 6][Week6]
+[Week 7][Week7]  | [Week 8][Week8]  | [Week 9][Week9]
+[Week 10][Week10] | [Week 11][Week11] | [Week 12][Week12]
+[Week 13][Week13] | [Week 14][Week14] | [Week 15][Week15]
 
-#### Bug Tracker
-- I do not care which one you use, however I would advise not spending much time selecting one, or setting one up yourself.
-- One good one you may use can be found [here](http://www.freebugbase.com/login.php).
-- For submission, you may place a link with the necessary login information into the dropbox. You may place this in a text file 
- 
-#### VM/Version Control System Setup
-- You will have the appropriate VM supplied to you.
-- Play around with the VM and put some simple hello world files on there.
-- Make sure everything is squared away and your team has access to all the files.
-- As far as a version control system goes, I am more than happy to create a SVN account for you on the SE machines. - However, I do realize not everyone loves SVN. If you have your own Version Control System (VCS) that you would rather utilize, feel free to do so. A word of warning: any issues with your VCS are yours to deal with, and the customer will not be happy with project delays due to issues with your VCS.
+[Week1]: https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-1   
+[Week2]: https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-2  
+[Week3]: https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-3   
+[Week4]: https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-4  
+[Week5]: https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-5   
+[Week6]: https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-6  
+[Week7]: https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-7   
+[Week8]: https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-8  
+[Week9]: https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-9   
+[Week10]: https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-10 
+[Week11]: https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-11 
+[Week12]: https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-12 
+[Week13]: https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-13 
+[Week14]: https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-14 
+[Week15]: https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-15 
 
-#### Requirements/Design Document
-- These should be kept up to date as the term progresses.
-- These are borrowed from 261. Feel free to tweak as you see fit. You may also borrow ideas off the web.
-- [Requirements Document](http://www.se.rit.edu/%7Eswen-261/projects/Tool%20Sharing%20System/Requirements%20-%20ToolShare.doc) which should include (but not limited to):
-   * Sequence diagrams
-   * Include all wireframes [try this](http://mockflow.com/)
-   * If you choose to use MVC, make sure to go into details
-- [Design Document](http://www.se.rit.edu/%7Eswen-261/projects/Design.doc) 
-   * Test Plan
-   * Class Diagram
+***
 
-## R1
-#### (You will want to clarify exactly what the customer desires)
+### Week 1
++ **Session 1**
+  - Topic(s): Course Introduction
+  - Supporting Materials
+    * Ch 10 (10.1-10.4)
+    * [Web Design vs. Web Programming][1-1-3]
+  - Class Activity
+  - Project Deliverable
+    * Team Preference Survey
+  - Project Points
++ **Session 2**
+  - Topic(s): Web Engineering vs. Software Engineering
+  - Supporting Materials
+  - Class Activity
+    * Requirements Activity
+  - Project Deliverable
+  - Project Points
++ **Session 3**
+  - Topic(s):
+  - Supporting Materials
+  - Class Activity
+  - Project Deliverable
+  - Project Points
 
-#### Deliverables
-- Proper development  & “production”environment setup.
-   * Virtual machines
-   * Deployment process
-   * Bug Tracking
-   * Version control system
-- Main page setup
-- Facebook tie in
-- You may leave all of your source code in your Version Control System. There is no need to submit.
-- Small .pdf document containing: 
-   * Your version control system link & any appropriate logins
-   * Links to your production and staging applications (which are properly tagged as R1)
-- Stock ticker (Retrieve information from existing external API’s)
-- Updated documentation (design & requirements).
-- Your staging & production environments should be mirrors of each other.
-- Create a virtual directory for the release titled R1. 
-   * This means that the release should be http://vm549-x.se.rit.edu/R1/
-- Make sure that your website is publicly accessible to the outside world. This is required for the 1st deliverable and I encourage you to test your application early & often.
-- “Final” deliverable is on the production website.
-- Other items as will be defined by customer,
+### Week 2
++ **Session 1**
+  - Topic(s): Web Basics
+  - Supporting Materials
+    * Ch 1 (1.1-1.3)
+    * Ch 5 (5.2-5.5)
+    * Ch6 (6.1-6.3)
+    * [Web Engineering][2-1-3]
+  - Class Activity
+  - Project Deliverable
+  - Project Points
++ **Session 2**
+  - Topic(s): Requirements
+  - Supporting Materials
+    * [Requirements Engineering][2-2-3]
+  - Class Activity
+  - Project Deliverable
+  - Project Points
++ **Session 3**
+  - Topic(s):
+  - Supporting Materials
+  - Class Activity
+    * Visual Studio Introduction
+  - Project Deliverable
+  - Project Points
 
-#### Presentation
-Presentation guidelines can be found [here](https://github.com/dan7800/SWEN-344/wiki/Presentations)
+### Week 3
++ **Session 1**
+  - Topic(s):
+  - Supporting Materials
+    * Ch 2 (all)
+    * [MVC4][3-1-3]
+  - Class Activity
+    * Web Terms & Testing
+  - Project Deliverable
+  - Project Points
++ **Session 2**
+  - Topic(s): JavaScript / JQuery
+  - Supporting Materials
+    * Ch 4 (4.1-4.3;4.6)
+    * [jQuery][3-2-3]
+  - Class Activity
+  - Project Deliverable
+  - Project Points
++ **Session 3**
+  - Topic(s):
+  - Supporting Materials
+    * 6.6.2
+    * [WS Benefits & Drawbacks][3-3-3-1]
+    * [Web Services][3-3-3-2]
+  - Class Activity
+    * JQuery
+  - Project Deliverable
+  - Project Points
 
-#### Post Mortem
-Post Mortem guidelines can be found [here](https://github.com/dan7800/SWEN-344/wiki/Post-Mortems)
+### Week 4
++ **Session 1**
+  - Topic(s): Web Services
+  - Supporting Materials
+  - Class Activity
+  - Project Deliverable
+    * Requirements Document Bug Tracker
+    * VM Setup
+  - Project Points: 7
++ **Session 2**
+  - Topic(s):
+  - Supporting Materials
+  - Class Activity
+    * Web Services Activity
+  - Project Deliverable
+  - Project Points
++ **Session 3**
+  - Topic(s):
+  - Supporting Materials
+  - Class Activity
+    * Environment Setup
+  - Project Deliverable
+  - Project Points
 
-## R2 
-#### (You will want to clarify exactly what the customer desires)
+### Week 5
++ **Session 1**
+  - Topic(s): Web Testing
+  - Supporting Materials
+    * [Web Unit Testing][5-1-3-1] (know basic terms)
+    * [10 Testing Guidelines][5-1-3-2]
+  - Class Activity
+  - Project Deliverable
+    * Design Document
+  - Project Points: 7
++ **Session 2**
+  - Topic(s):
+  - Supporting Materials
+  - Class Activity
+    * Web Testing
+  - Project Deliverable
+  - Project Points
++ **Session 3**
+  - Topic(s):
+  - Supporting Materials
+  - Class Activity
+    * UI Show & Tell
+  - Project Deliverable
+  - Project Points
 
-#### Deliverables
-- Two main additions for functionality include:
-   * Stock ticker (Storing information)
-   * Calendar
-   * Other items as will be defined by customer,
-- Updated documentation.
-- Small .pdf document containing: 
-   * Your version control system link & any appropriate logins
-   * Links to your production and staging applications (which are properly tagged as R1)
-- Analytics feature for customer. You will need to elicit the precise details with the customer.
-   * Something like Google Analytics here is fine.
-- A fully implemented system with good usability.
-- Your staging & production environments should be mirrors of each other
-- “Final” deliverable is on the production website.
-- Chat feature.
-   * Chat & save chat history
-   * Presentation adheres to several guidelines as what was done for R1.
-- Create a [virtual directory](http://support.microsoft.com/kb/172138) for the release titled R2. 
-   * This means that the release should be http://vm549-x.se.rit.edu/R2/
-- You may leave all of your source code in your Version Control System. There is no need to submit.
-- All data should be stored in your MSSQL database. Do not plan on storing anything in local files (IE .csv or .xml files)
-- Everything should be as functional as possible. Additionally, the application should be much more aesthetically pleasing.
-- Be sure that the database is properly setup. This includes:
-   * Schema
-   * Propagation mechanism
-   * Functionality
-   * Security (you can discuss this with customer)
-- Application should work in:
-   * Various versions of Internet Explorer
-   * Various versions of FireFox
-   * Various versions of Chrome
-   * Mobile devices (Iphone, Ipad, Android)
+### Week 6
++ **Session 1**
+  - Topic(s): Exam #1
+  - Supporting Materials
+  - Class Activity
+  - Project Deliverable
+  - Project Points
++ **Session 2**
+  - Topic(s): Twitter Bootstrap
+  - Supporting Materials
+  - Class Activity
+  - Project Deliverable
+  - Project Points
++ **Session 3**
+  - Topic(s):
+  - Supporting Materials
+  - Class Activity
+    * Cross-Team Roles
+  - Project Deliverable
+  - Project Points
 
-#### R2 Presentations
-Presentation guidelines can be found [here](https://github.com/dan7800/SWEN-344/wiki/Presentations) 
+### Week 7
++ **Session 1**
+  - Topic(s): R1 Presentations
+  - Supporting Materials
+  - Class Activity
+  - Project Deliverable
+    * [R1][7-1-4]
+  - Project Points: 37
++ **Session 2**
+  - Topic(s): R1 Presentations
+  - Supporting Materials
+  - Class Activity
+  - Project Deliverable
+  - Project Points
++ **Session 3**
+  - Topic(s): R1 Presentations
+  - Supporting Materials
+  - Class Activity
+  - Project Deliverable
+  - Project Points
 
-#### Post Mortem
-Post Mortem guidelines can be found [here](https://github.com/dan7800/SWEN-344/wiki/Post-Mortems)
+### Week 8
++ **Session 1**
+  - Topic(s):
+  - Supporting Materials
+  - Class Activity
+    * Post Mortem
+  - Project Deliverable
+    * [R1 Post Mortem][8-1-4]
+  - Project Points: 3
++ **Session 2**
+  - Topic(s): Designing Databases
+  - Supporting Materials
+    * [Database Introduction][8-2-3-1]
+    * [SQL Commands][8-2-3-2] (1-4)
+    * [DB ER Diagrams][8-2-3-3] (Intro, Cardinality, Tips)
+  - Class Activity
+  - Project Deliverable
+  - Project Points
++ **Session 3**
+  - Topic(s): Implementing Databases
+  - Supporting Materials
+  - Class Activity
+  - Project Deliverable
+  - Project Points
+
+### Week 9
++ **Session 1**
+  - Topic(s):
+  - Supporting Materials
+  - Class Activity
+    * Design Your Database
+  - Project Deliverable
+  - Project Points
++ **Session 2**
+  - Topic(s):
+  - Supporting Materials
+  - Class Activity
+    * Database Activity
+  - Project Deliverable
+  - Project Points
++ **Session 3**
+  - Topic(s): HTML5
+  - Supporting Materials
+    * [HTML5][9-3-3]
+  - Class Activity
+  - Project Deliverable
+  - Project Points
+
+### Week 10
++ **Session 1**
+  - Topic(s):
+  - Supporting Materials
+  - Class Activity
+    * HTML5 Activity
+  - Project Deliverable
+    * Beta Release
+  - Project Points
++ **Session 2**
+  - Topic(s): Security
+  - Supporting Materials
+    * Ch 13 (13.1-13.4; 13.5-13.6.2)
+    * [Security Guidelines][10-2-3-1] (3, 4, 5, 8, 9, 18, 20)
+    * [Threat Modeling][10-2-3-1]
+  - Class Activity
+  - Project Deliverable
+  - Project Points
++ **Session 3**
+  - Topic(s):
+  - Supporting Materials
+  - Class Activity
+    * Cross Team Security Testing
+  - Project Deliverable
+  - Project Points
+
+### Week 11
++ **Session 1**
+  - Topic(s): Web Usability
+  - Supporting Materials
+    * Ch 11 (11.1-11.4)
+    * [UI Guidelines][11-1-3]
+  - Class Activity
+  - Project Deliverable
+  - Project Points
++ **Session 2**
+  - Topic(s): CSS
+  - Supporting Materials
+  - Class Activity
+  - Project Deliverable
+  - Project Points
++ **Session 3**
+  - Topic(s):
+  - Supporting Materials
+  - Class Activity
+    * CSS Activity
+  - Project Deliverable
+  - Project Points
+
+### Week 12
++ **Session 1**
+  - Topic(s): Exam #2
+  - Supporting Materials
+  - Class Activity
+  - Project Deliverable
+  - Project Points
++ **Session 2**
+  - Topic(s): Google Analytics
+  - Supporting Materials
+  - Class Activity
+    * Google Analytics
+  - Project Deliverable
+  - Project Points
++ **Session 3**
+  - Topic(s): Web Tools
+  - Supporting Materials
+    * Ch 12 (12.1-12.2; 12.8-12.9)
+  - Class Activity
+  - Project Deliverable
+  - Project Points
+
+### Week 13
++ **Session 1**
+  - Topic(s): Team Tool Presentations
+  - Supporting Materials
+    * Ch 8 (8.1-8.2; 8.3.3; 8.5)
+  - Class Activity
+    * Team Tool Presenations
+  - Project Deliverable
+    * [H1 Web Tool][13-1-5]
+  - Project Points
++ **Session 2**
+  - Topic(s): Team Tool Presentations
+  - Supporting Materials
+  - Class Activity
+  - Project Deliverable
+  - Project Points
++ **Session 3**
+  - Topic(s):
+  - Supporting Materials
+  - Class Activity
+    * Cross Team Roles
+  - Project Deliverable
+  - Project Points
+
+### Week 14
++ **Session 1**
+  - Topic(s):
+  - Supporting Materials
+  - Class Activity
+    * UI Show & Tell
+  - Project Deliverable
+  - Project Points
++ **Session 2**
+  - Topic(s):
+  - Supporting Materials
+  - Class Activity
+    * Case Study
+  - Project Deliverable
+  - Project Points
++ **Session 3**
+  - Topic(s):
+  - Supporting Materials
+  - Class Activity
+    * Team Work & Question Time
+  - Project Deliverable
+  - Project Points
+
+### Week 15
++ **Session 1**
+  - Topic(s): Final Project Presentations
+  - Supporting Materials
+  - Class Activity
+  - Project Deliverable
+    * [R2][15-1-4]
+  - Project Points: 43
++ **Session 2**
+  - Topic(s): Final Project Presentations
+  - Supporting Materials
+  - Class Activity
+  - Project Deliverable
+  - Project Points
++ **Session 3**
+  - Topic(s): Final Project Presentations & Post Mortem
+  - Supporting Materials
+  - Class Activity
+  - Project Deliverable
+    * [R2 Post Mortem][15-3-4]
+  - Project Points: 3
+
+
+[1-1-3]: http://www.wisegeek.org/what-does-a-web-designer-do.htm
+[2-1-3]: http://arxiv.org/ftp/cs/papers/0306/0306108.pdf
+[2-2-3]: http://www.websofte.com/blog/29-requirements-engineering-for-web-applications
+[3-1-3]: http://msdn.microsoft.com/en-us/vs11trainingcourse_aspnetmvc4.aspx
+[3-2-3]: http://www.sitepoint.com/whats-so-good-about-jquery/
+[3-3-3-1]: http://social.msdn.microsoft.com/Forums/en-US/asmxandxml/thread/435f43a9-ee17-4700-8c9d-d9c3ba57b5ef/
+[3-3-3-2]: http://www.w3schools.com/webservices/ws_intro.asp
+[5-1-3-1]: http://msdn.microsoft.com/en-us/library/hh404088.aspx
+[5-1-3-2]: http://www.adminitrack.com/articles/testingyourwebapps.aspx
+[7-1-4]: https://github.com/dan7800/SWEN-344/wiki/Deliverables#r1
+[8-1-4]: https://github.com/dan7800/SWEN-344/wiki/Post-Mortems
+[8-2-3-1]: 
+[8-2-3-2]: http://www.w3schools.com/sql/
+[8-2-3-3]: http://www.smartdraw.com/resources/tutorials/entity-relationship-diagrams/
+[9-3-3]: http://janderson99.hubpages.com/hub/HTML5-is-Here-Now-HTML5-Benefits-for-Users-and-Developers
+[10-2-3-1]: http://www.sans.org/critical-security-controls/
+[10-2-3-2]: https://www.owasp.org/index.php/Application_Threat_Modeling
+[11-1-3]: http://speckyboy.com/2011/03/31/10-essential-web-application-usability-guidelines/
+[13-1-5]: http://www.se.rit.edu/~swen-344/homeworks/homeworktools.html
+[15-1-4]: https://github.com/dan7800/SWEN-344/wiki/Deliverables#r2
+[15-3-4]: https://github.com/dan7800/SWEN-344/wiki/Post-Mortems
