@@ -21,6 +21,7 @@
   - Class Activity
   - Project Deliverable
   - Project Points
+  
 ### Week 2
 + **Session 1**
   - Topic(s): Web Basics
@@ -46,6 +47,7 @@
     * Visual Studio Introduction
   - Project Deliverable
   - Project Points
+  
 ### Week 3
 + **Session 1**
   - Topic(s):
@@ -74,6 +76,7 @@
     * JQuery
   - Project Deliverable
   - Project Points
+  
 ### Week 4
 + **Session 1**
   - Topic(s): Web Services
@@ -97,6 +100,7 @@
     * Environment Setup
   - Project Deliverable
   - Project Points
+  
 ### Week 5
 + **Session 1**
   - Topic(s): Web Testing
@@ -121,6 +125,7 @@
     * UI Show & Tell
   - Project Deliverable
   - Project Points
+  
 ### Week 6
 + **Session 1**
   - Topic(s): Exam #1
@@ -141,6 +146,7 @@
     * Cross-Team Roles
   - Project Deliverable
   - Project Points
+  
 ### Week 7
 + **Session 1**
   - Topic(s): R1 Presentations
@@ -161,6 +167,7 @@
   - Class Activity
   - Project Deliverable
   - Project Points
+  
 ### Week 8
 + **Session 1**
   - Topic(s):
@@ -185,6 +192,7 @@
   - Class Activity
   - Project Deliverable
   - Project Points
+  
 ### Week 9
 + **Session 1**
   - Topic(s):
@@ -207,6 +215,7 @@
   - Class Activity
   - Project Deliverable
   - Project Points
+  
 ### Week 10
 + **Session 1**
   - Topic(s):
@@ -232,6 +241,7 @@
     * Cross Team Security Testing
   - Project Deliverable
   - Project Points
+  
 ### Week 11
 + **Session 1**
   - Topic(s): Web Usability
@@ -254,6 +264,7 @@
     * CSS Activity
   - Project Deliverable
   - Project Points
+  
 ### Week 12
 + **Session 1**
   - Topic(s): Exam #2
@@ -275,6 +286,7 @@
   - Class Activity
   - Project Deliverable
   - Project Points
+  
 ### Week 13
 + **Session 1**
   - Topic(s): Team Tool Presentations
@@ -298,6 +310,7 @@
     * Cross Team Roles
   - Project Deliverable
   - Project Points
+  
 ### Week 14
 + **Session 1**
   - Topic(s):
@@ -320,6 +333,7 @@
     * Team Work & Question Time
   - Project Deliverable
   - Project Points
+  
 ### Week 15
 + **Session 1**
   - Topic(s): Final Project Presentations
@@ -360,4 +374,3 @@
 [10-2-3-2]: https://www.owasp.org/index.php/Application_Threat_Modeling
 [11-1-3]: http://speckyboy.com/2011/03/31/10-essential-web-application-usability-guidelines/
 [13-1-5]: http://www.se.rit.edu/~swen-344/homeworks/homeworktools.html
-
