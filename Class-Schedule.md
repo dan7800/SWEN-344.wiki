@@ -1,4 +1,19 @@
-Contents:
+Quick Jump:
+- [Week 1](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-1)
+- [Week 2](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-2)
+- [Week 3](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-3)
+- [Week 4](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-4)
+- [Week 5](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-5)
+- [Week 6](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-6)
+- [Week 7](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-7)
+- [Week 8](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-8)
+- [Week 9](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-9)
+- [Week 10](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-10)
+- [Week 11](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-11)
+- [Week 12](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-12)
+- [Week 13](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-13)
+- [Week 14](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-14)
+- [Week 15](https://github.com/dan7800/SWEN-344/wiki/Class-Schedule#week-15)
 
 ### Week 1
 + **Session 1**
@@ -23,7 +38,7 @@ Contents:
   - Class Activity
   - Project Deliverable
   - Project Points
-  
+
 ### Week 2
 + **Session 1**
   - Topic(s): Web Basics
@@ -49,7 +64,7 @@ Contents:
     * Visual Studio Introduction
   - Project Deliverable
   - Project Points
-  
+
 ### Week 3
 + **Session 1**
   - Topic(s):
@@ -78,7 +93,7 @@ Contents:
     * JQuery
   - Project Deliverable
   - Project Points
-  
+
 ### Week 4
 + **Session 1**
   - Topic(s): Web Services
@@ -102,7 +117,7 @@ Contents:
     * Environment Setup
   - Project Deliverable
   - Project Points
-  
+
 ### Week 5
 + **Session 1**
   - Topic(s): Web Testing
@@ -127,7 +142,7 @@ Contents:
     * UI Show & Tell
   - Project Deliverable
   - Project Points
-  
+
 ### Week 6
 + **Session 1**
   - Topic(s): Exam #1
@@ -148,7 +163,7 @@ Contents:
     * Cross-Team Roles
   - Project Deliverable
   - Project Points
-  
+
 ### Week 7
 + **Session 1**
   - Topic(s): R1 Presentations
@@ -169,7 +184,7 @@ Contents:
   - Class Activity
   - Project Deliverable
   - Project Points
-  
+
 ### Week 8
 + **Session 1**
   - Topic(s):
@@ -194,7 +209,7 @@ Contents:
   - Class Activity
   - Project Deliverable
   - Project Points
-  
+
 ### Week 9
 + **Session 1**
   - Topic(s):
@@ -217,7 +232,7 @@ Contents:
   - Class Activity
   - Project Deliverable
   - Project Points
-  
+
 ### Week 10
 + **Session 1**
   - Topic(s):
@@ -243,7 +258,7 @@ Contents:
     * Cross Team Security Testing
   - Project Deliverable
   - Project Points
-  
+
 ### Week 11
 + **Session 1**
   - Topic(s): Web Usability
@@ -266,7 +281,7 @@ Contents:
     * CSS Activity
   - Project Deliverable
   - Project Points
-  
+
 ### Week 12
 + **Session 1**
   - Topic(s): Exam #2
@@ -288,7 +303,7 @@ Contents:
   - Class Activity
   - Project Deliverable
   - Project Points
-  
+
 ### Week 13
 + **Session 1**
   - Topic(s): Team Tool Presentations
@@ -312,7 +327,7 @@ Contents:
     * Cross Team Roles
   - Project Deliverable
   - Project Points
-  
+
 ### Week 14
 + **Session 1**
   - Topic(s):
@@ -335,7 +350,7 @@ Contents:
     * Team Work & Question Time
   - Project Deliverable
   - Project Points
-  
+
 ### Week 15
 + **Session 1**
   - Topic(s): Final Project Presentations
