@@ -91,4 +91,5 @@ An overview of the deliverables can be found [here](https://github.com/jaredsmit
 
 ### Useful Information
 - This [gitignore](http://www.se.rit.edu/%7Eswen-344/files/gitignore.html) file may be helpful to you.
+   * NOTE: If you use GitHub for your VCS, they will give you a `.gitignore` when you create a repository.
 - This [FAQ](http://www.se.rit.edu/~swen-344/projects/WebFAQ.htm) page may help you in setting up your server/environment.
